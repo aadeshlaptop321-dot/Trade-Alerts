@@ -1,13 +1,5 @@
 {
- "count": {
-  "BANK NIFTY|2026-12-01": 6,
-  "CRUDE OIL (WTI)|2026-12-01": 6,
-  "GOLD (COMEX)|2026-12-01": 6,
-  "NATURAL GAS|2026-12-01": 6,
-  "NIFTY 50|2026-12-01": 6,
-  "SENSEX|2026-12-01": 6,
-  "SILVER (COMEX)|2026-12-01": 5
- },
+ "count": {},
  "fail": {
   "BANK NIFTY": 0,
   "CRUDE OIL (WTI)": 0,
