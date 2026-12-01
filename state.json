@@ -1,6 +1,6 @@
 {
  "count": {
-  "BANK NIFTY|2026-12-01": 3,
+  "BANK NIFTY|2026-12-01": 4,
   "NIFTY 50|2026-12-01": 3,
   "SENSEX|2026-12-01": 1
  },
@@ -18,6 +18,7 @@
   "BANK NIFTY|orb|up": "2026-11-30T13:45:00",
   "BANK NIFTY|pdh|up": "2026-12-01T11:40:00",
   "BANK NIFTY|st|dn": "2026-12-01T10:30:00",
+  "BANK NIFTY|st|up": "2026-12-01T12:10:00",
   "CRUDE OIL (WTI)|pdh|up": "2026-11-30T15:05:00",
   "CRUDE OIL (WTI)|st|dn": "2026-11-30T16:50:00",
   "CRUDE OIL (WTI)|st|up": "2026-11-30T18:50:00",
