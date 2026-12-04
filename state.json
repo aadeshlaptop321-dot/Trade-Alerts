@@ -1,6 +1,6 @@
 {
  "count": {
-  "BANK NIFTY|2026-12-04": 3,
+  "BANK NIFTY|2026-12-04": 4,
   "NIFTY 50|2026-12-04": 4,
   "SENSEX|2026-12-04": 3
  },
@@ -17,7 +17,7 @@
  "sent": {
   "BANK NIFTY|orb|dn": "2026-12-03T10:35:00",
   "BANK NIFTY|orb|up": "2026-12-04T10:10:00",
-  "BANK NIFTY|pdh|up": "2026-12-01T13:00:00",
+  "BANK NIFTY|pdh|up": "2026-12-04T10:45:00",
   "BANK NIFTY|pdl|dn": "2026-12-04T10:05:00",
   "BANK NIFTY|st|dn": "2026-12-01T12:50:00",
   "BANK NIFTY|st|up": "2026-12-04T10:10:00",
