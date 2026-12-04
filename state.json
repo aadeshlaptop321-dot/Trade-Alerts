@@ -2,6 +2,7 @@
  "count": {
   "BANK NIFTY|2026-12-04": 4,
   "CRUDE OIL (WTI)|2026-12-04": 1,
+  "GOLD (COMEX)|2026-12-04": 1,
   "NIFTY 50|2026-12-04": 5,
   "SENSEX|2026-12-04": 4
  },
@@ -27,7 +28,7 @@
   "CRUDE OIL (WTI)|st|dn": "2026-12-03T23:00:00",
   "CRUDE OIL (WTI)|st|up": "2026-12-04T11:25:00",
   "GOLD (COMEX)|pdh|up": "2026-12-03T12:20:00",
-  "GOLD (COMEX)|pdl|dn": "2026-12-02T09:40:00",
+  "GOLD (COMEX)|pdl|dn": "2026-12-04T12:35:00",
   "GOLD (COMEX)|st|dn": "2026-12-03T13:20:00",
   "GOLD (COMEX)|st|up": "2026-12-03T15:00:00",
   "NATURAL GAS|pdh|up": "2026-12-01T18:40:00",
