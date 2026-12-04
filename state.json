@@ -1,6 +1,6 @@
 {
  "count": {
-  "BANK NIFTY|2026-12-04": 1,
+  "BANK NIFTY|2026-12-04": 3,
   "NIFTY 50|2026-12-04": 2
  },
  "fail": {
@@ -15,10 +15,11 @@
  "morning": "2026-12-04",
  "sent": {
   "BANK NIFTY|orb|dn": "2026-12-03T10:35:00",
+  "BANK NIFTY|orb|up": "2026-12-04T10:10:00",
   "BANK NIFTY|pdh|up": "2026-12-01T13:00:00",
   "BANK NIFTY|pdl|dn": "2026-12-04T10:05:00",
   "BANK NIFTY|st|dn": "2026-12-01T12:50:00",
-  "BANK NIFTY|st|up": "2026-12-03T13:35:00",
+  "BANK NIFTY|st|up": "2026-12-04T10:10:00",
   "CRUDE OIL (WTI)|pdh|up": "2026-12-02T14:50:00",
   "CRUDE OIL (WTI)|pdl|dn": "2026-12-03T15:05:00",
   "CRUDE OIL (WTI)|st|dn": "2026-12-03T23:00:00",
