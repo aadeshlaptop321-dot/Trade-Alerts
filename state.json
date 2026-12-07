@@ -1,7 +1,8 @@
 {
  "count": {
   "BANK NIFTY|2026-12-07": 4,
-  "CRUDE OIL (WTI)|2026-12-07": 3
+  "CRUDE OIL (WTI)|2026-12-07": 3,
+  "SILVER (COMEX)|2026-12-07": 1
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -39,7 +40,7 @@
   "SENSEX|st|up": "2026-12-04T10:45:00",
   "SILVER (COMEX)|pdl|dn": "2026-12-04T20:40:00",
   "SILVER (COMEX)|st|dn": "2026-12-04T18:35:00",
-  "SILVER (COMEX)|st|up": "2026-12-04T19:05:00"
+  "SILVER (COMEX)|st|up": "2026-12-07T11:40:00"
  },
  "stale": {
   "BANK NIFTY": "2026-11-24",
