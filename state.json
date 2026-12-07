@@ -1,5 +1,7 @@
 {
- "count": {},
+ "count": {
+  "BANK NIFTY|2026-12-07": 1
+ },
  "fail": {
   "BANK NIFTY": 0,
   "CRUDE OIL (WTI)": 0,
@@ -14,6 +16,7 @@
   "BANK NIFTY|orb|up": "2026-12-04T10:10:00",
   "BANK NIFTY|pdh|up": "2026-12-04T13:55:00",
   "BANK NIFTY|pdl|dn": "2026-12-04T10:05:00",
+  "BANK NIFTY|st|dn": "2026-12-07T09:30:00",
   "BANK NIFTY|st|up": "2026-12-04T10:10:00",
   "CRUDE OIL (WTI)|st|dn": "2026-12-04T20:45:00",
   "CRUDE OIL (WTI)|st|up": "2026-12-04T22:00:00",
