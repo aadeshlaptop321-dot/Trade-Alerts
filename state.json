@@ -6,7 +6,7 @@
   "NATURAL GAS|2026-12-07": 6,
   "NIFTY 50|2026-12-07": 2,
   "SENSEX|2026-12-07": 3,
-  "SILVER (COMEX)|2026-12-07": 2
+  "SILVER (COMEX)|2026-12-07": 3
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -45,7 +45,7 @@
   "SENSEX|st|up": "2026-12-07T12:40:00",
   "SILVER (COMEX)|pdl|dn": "2026-12-04T20:40:00",
   "SILVER (COMEX)|st|dn": "2026-12-07T15:25:00",
-  "SILVER (COMEX)|st|up": "2026-12-07T11:40:00"
+  "SILVER (COMEX)|st|up": "2026-12-07T20:30:00"
  },
  "stale": {
   "BANK NIFTY": "2026-11-24",
