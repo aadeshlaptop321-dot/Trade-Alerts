@@ -1,7 +1,7 @@
 {
  "count": {
   "BANK NIFTY|2026-12-08": 5,
-  "CRUDE OIL (WTI)|2026-12-08": 4,
+  "CRUDE OIL (WTI)|2026-12-08": 5,
   "GOLD (COMEX)|2026-12-08": 5,
   "NATURAL GAS|2026-12-08": 3,
   "NIFTY 50|2026-12-08": 3,
@@ -21,7 +21,7 @@
   "BANK NIFTY|orb|dn": "2026-12-08T14:35:00",
   "BANK NIFTY|st|dn": "2026-12-08T11:55:00",
   "CRUDE OIL (WTI)|pdh|up": "2026-12-07T14:50:00",
-  "CRUDE OIL (WTI)|pdl|dn": "2026-12-08T15:05:00",
+  "CRUDE OIL (WTI)|pdl|dn": "2026-12-08T15:40:00",
   "CRUDE OIL (WTI)|st|dn": "2026-12-08T12:35:00",
   "CRUDE OIL (WTI)|st|up": "2026-12-08T13:05:00",
   "GOLD (COMEX)|pdh|up": "2026-12-07T20:25:00",
