@@ -1,5 +1,7 @@
 {
- "count": {},
+ "count": {
+  "NATURAL GAS|2026-12-09": 1
+ },
  "fail": {
   "BANK NIFTY": 0,
   "CRUDE OIL (WTI)": 0,
@@ -22,7 +24,7 @@
   "GOLD (COMEX)|st|up": "2026-12-08T19:50:00",
   "NATURAL GAS|pdh|up": "2026-12-08T12:40:00",
   "NATURAL GAS|st|dn": "2026-12-08T17:05:00",
-  "NATURAL GAS|st|up": "2026-12-08T19:05:00",
+  "NATURAL GAS|st|up": "2026-12-09T09:15:00",
   "NIFTY 50|orb|up": "2026-12-08T13:25:00",
   "NIFTY 50|st|dn": "2026-12-08T12:05:00",
   "NIFTY 50|st|up": "2026-12-07T12:45:00",
