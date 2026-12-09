@@ -1,7 +1,8 @@
 {
  "count": {
   "NATURAL GAS|2026-12-09": 1,
-  "NIFTY 50|2026-12-09": 1
+  "NIFTY 50|2026-12-09": 1,
+  "SENSEX|2026-12-09": 1
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -32,7 +33,7 @@
   "SENSEX|orb|dn": "2026-12-07T12:25:00",
   "SENSEX|orb|up": "2026-12-08T13:25:00",
   "SENSEX|st|dn": "2026-12-08T12:05:00",
-  "SENSEX|st|up": "2026-12-07T12:40:00",
+  "SENSEX|st|up": "2026-12-09T09:40:00",
   "SILVER (COMEX)|st|dn": "2026-12-08T20:55:00",
   "SILVER (COMEX)|st|up": "2026-12-08T20:05:00"
  },
