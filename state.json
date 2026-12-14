@@ -1,5 +1,6 @@
 {
  "count": {
+  "BANK NIFTY|2026-12-14": 1,
   "CRUDE OIL (WTI)|2026-12-14": 2,
   "NATURAL GAS|2026-12-14": 1
  },
@@ -14,6 +15,7 @@
  },
  "morning": "2026-12-14",
  "sent": {
+  "BANK NIFTY|orb|dn": "2026-12-14T10:40:00",
   "BANK NIFTY|orb|up": "2026-12-11T12:45:00",
   "BANK NIFTY|st|up": "2026-12-11T12:20:00",
   "CRUDE OIL (WTI)|st|dn": "2026-12-11T19:05:00",
