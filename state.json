@@ -1,6 +1,7 @@
 {
  "count": {
-  "NIFTY 50|2026-12-15": 1
+  "BANK NIFTY|2026-12-15": 2,
+  "NIFTY 50|2026-12-15": 2
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -13,7 +14,8 @@
  },
  "morning": "2026-12-15",
  "sent": {
-  "BANK NIFTY|orb|dn": "2026-12-14T10:40:00",
+  "BANK NIFTY|orb|dn": "2026-12-15T09:55:00",
+  "BANK NIFTY|st|dn": "2026-12-15T09:55:00",
   "BANK NIFTY|st|up": "2026-12-14T12:40:00",
   "CRUDE OIL (WTI)|st|dn": "2026-12-14T17:35:00",
   "CRUDE OIL (WTI)|st|up": "2026-12-14T14:30:00",
@@ -22,7 +24,7 @@
   "NATURAL GAS|pdl|dn": "2026-12-14T17:35:00",
   "NATURAL GAS|st|dn": "2026-12-14T12:10:00",
   "NATURAL GAS|st|up": "2026-12-14T15:20:00",
-  "NIFTY 50|orb|dn": "2026-12-14T14:55:00",
+  "NIFTY 50|orb|dn": "2026-12-15T09:55:00",
   "NIFTY 50|st|dn": "2026-12-15T09:45:00",
   "NIFTY 50|st|up": "2026-12-14T12:40:00",
   "SENSEX|orb|dn": "2026-12-14T13:40:00",
