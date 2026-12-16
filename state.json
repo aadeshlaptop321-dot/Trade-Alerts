@@ -1,5 +1,6 @@
 {
  "count": {
+  "BANK NIFTY|2026-12-16": 1,
   "CRUDE OIL (WTI)|2026-12-16": 1,
   "GOLD (COMEX)|2026-12-16": 2,
   "NATURAL GAS|2026-12-16": 2,
@@ -18,7 +19,7 @@
  },
  "morning": "2026-12-16",
  "sent": {
-  "BANK NIFTY|orb|dn": "2026-12-15T09:55:00",
+  "BANK NIFTY|orb|dn": "2026-12-16T12:10:00",
   "BANK NIFTY|st|dn": "2026-12-15T09:55:00",
   "BANK NIFTY|st|up": "2026-12-15T13:15:00",
   "CRUDE OIL (WTI)|pdl|dn": "2026-12-15T14:40:00",
