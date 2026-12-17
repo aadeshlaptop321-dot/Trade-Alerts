@@ -4,9 +4,9 @@
   "CRUDE OIL (WTI)|2026-12-17": 2,
   "GOLD (COMEX)|2026-12-17": 1,
   "NATURAL GAS|2026-12-17": 5,
-  "NIFTY 50|2026-12-17": 3,
+  "NIFTY 50|2026-12-17": 4,
   "SENSEX|2026-12-17": 5,
-  "SILVER (COMEX)|2026-12-17": 2
+  "SILVER (COMEX)|2026-12-17": 3
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -36,7 +36,7 @@
   "NATURAL GAS|st|dn": "2026-12-17T11:25:00",
   "NATURAL GAS|st|up": "2026-12-17T12:30:00",
   "NIFTY 50|orb|dn": "2026-12-16T13:35:00",
-  "NIFTY 50|orb|up": "2026-12-17T12:05:00",
+  "NIFTY 50|orb|up": "2026-12-17T13:45:00",
   "NIFTY 50|pdl|dn": "2026-12-17T13:05:00",
   "NIFTY 50|st|dn": "2026-12-15T14:55:00",
   "NIFTY 50|st|up": "2026-12-17T10:45:00",
@@ -47,7 +47,7 @@
   "SENSEX|st|up": "2026-12-17T12:10:00",
   "SILVER (COMEX)|pdh|up": "2026-12-17T10:25:00",
   "SILVER (COMEX)|pdl|dn": "2026-12-16T13:45:00",
-  "SILVER (COMEX)|st|dn": "2026-12-16T13:35:00",
+  "SILVER (COMEX)|st|dn": "2026-12-17T13:40:00",
   "SILVER (COMEX)|st|up": "2026-12-16T17:05:00"
  },
  "stale": {
