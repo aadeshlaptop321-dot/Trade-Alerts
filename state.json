@@ -1,6 +1,7 @@
 {
  "count": {
-  "NIFTY 50|2026-12-18": 1
+  "NATURAL GAS|2026-12-18": 1,
+  "NIFTY 50|2026-12-18": 2
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -28,9 +29,10 @@
   "NATURAL GAS|pdh|up": "2026-12-16T18:40:00",
   "NATURAL GAS|pdl|dn": "2026-12-17T14:00:00",
   "NATURAL GAS|st|dn": "2026-12-17T11:25:00",
-  "NATURAL GAS|st|up": "2026-12-17T12:30:00",
+  "NATURAL GAS|st|up": "2026-12-18T10:35:00",
   "NIFTY 50|orb|dn": "2026-12-16T13:35:00",
   "NIFTY 50|orb|up": "2026-12-17T13:45:00",
+  "NIFTY 50|pdh|up": "2026-12-18T10:45:00",
   "NIFTY 50|pdl|dn": "2026-12-17T14:00:00",
   "NIFTY 50|st|dn": "2026-12-15T14:55:00",
   "NIFTY 50|st|up": "2026-12-18T10:10:00",
