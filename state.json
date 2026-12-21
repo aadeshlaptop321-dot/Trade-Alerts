@@ -3,6 +3,7 @@
   "CRUDE OIL (WTI)|2026-12-21": 1,
   "GOLD (COMEX)|2026-12-21": 1,
   "NATURAL GAS|2026-12-21": 2,
+  "NIFTY 50|2026-12-21": 1,
   "SILVER (COMEX)|2026-12-21": 3
  },
  "fail": {
@@ -27,6 +28,7 @@
   "NATURAL GAS|pdl|dn": "2026-12-18T16:55:00",
   "NATURAL GAS|st|dn": "2026-12-21T09:25:00",
   "NATURAL GAS|st|up": "2026-12-21T09:50:00",
+  "NIFTY 50|orb|dn": "2026-12-21T10:25:00",
   "NIFTY 50|orb|up": "2026-12-18T13:40:00",
   "NIFTY 50|pdh|up": "2026-12-18T10:45:00",
   "NIFTY 50|st|up": "2026-12-18T10:10:00",
