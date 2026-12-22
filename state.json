@@ -1,6 +1,7 @@
 {
  "count": {
-  "GOLD (COMEX)|2026-12-22": 1
+  "GOLD (COMEX)|2026-12-22": 1,
+  "NATURAL GAS|2026-12-22": 1
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -22,7 +23,7 @@
   "GOLD (COMEX)|st|dn": "2026-12-22T09:25:00",
   "GOLD (COMEX)|st|up": "2026-12-21T18:40:00",
   "NATURAL GAS|pdl|dn": "2026-12-21T17:25:00",
-  "NATURAL GAS|st|dn": "2026-12-21T09:25:00",
+  "NATURAL GAS|st|dn": "2026-12-22T09:35:00",
   "NATURAL GAS|st|up": "2026-12-21T12:50:00",
   "NIFTY 50|orb|dn": "2026-12-21T14:20:00",
   "SILVER (COMEX)|pdh|up": "2026-12-21T11:25:00",
