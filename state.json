@@ -1,5 +1,6 @@
 {
  "count": {
+  "BANK NIFTY|2026-12-24": 1,
   "CRUDE OIL (WTI)|2026-12-24": 1,
   "NIFTY 50|2026-12-24": 1,
   "SENSEX|2026-12-24": 2
@@ -17,6 +18,7 @@
  "sent": {
   "BANK NIFTY|orb|dn": "2026-12-22T11:20:00",
   "BANK NIFTY|orb|up": "2026-12-23T14:20:00",
+  "BANK NIFTY|pdh|up": "2026-12-24T12:45:00",
   "BANK NIFTY|pdl|dn": "2026-12-21T12:10:00",
   "BANK NIFTY|st|dn": "2026-12-23T13:35:00",
   "BANK NIFTY|st|up": "2026-12-23T14:20:00",
