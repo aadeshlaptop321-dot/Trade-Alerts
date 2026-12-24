@@ -3,7 +3,7 @@
   "BANK NIFTY|2026-12-24": 2,
   "CRUDE OIL (WTI)|2026-12-24": 1,
   "NIFTY 50|2026-12-24": 2,
-  "SENSEX|2026-12-24": 3
+  "SENSEX|2026-12-24": 4
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -40,7 +40,7 @@
   "NIFTY 50|st|up": "2026-12-23T12:40:00",
   "SENSEX|orb|dn": "2026-12-24T09:55:00",
   "SENSEX|orb|up": "2026-12-23T14:20:00",
-  "SENSEX|pdl|dn": "2026-12-24T12:45:00",
+  "SENSEX|pdl|dn": "2026-12-24T13:35:00",
   "SENSEX|st|dn": "2026-12-23T13:35:00",
   "SENSEX|st|up": "2026-12-23T12:30:00",
   "SILVER (COMEX)|pdh|up": "2026-12-21T11:25:00",
