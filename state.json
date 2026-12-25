@@ -42,12 +42,12 @@
   "SILVER (COMEX)|st|up": "2026-12-23T20:15:00"
  },
  "stale": {
-  "BANK NIFTY": "2026-11-24",
+  "BANK NIFTY": "2026-12-25",
   "CRUDE OIL (WTI)": "2026-12-25",
   "GOLD (COMEX)": "2026-12-25",
   "NATURAL GAS": "2026-12-25",
-  "NIFTY 50": "2026-11-24",
-  "SENSEX": "2026-11-24",
+  "NIFTY 50": "2026-12-25",
+  "SENSEX": "2026-12-25",
   "SILVER (COMEX)": "2026-12-25"
  }
 }
