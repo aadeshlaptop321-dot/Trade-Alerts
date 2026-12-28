@@ -5,7 +5,7 @@
   "GOLD (COMEX)|2026-12-28": 2,
   "NATURAL GAS|2026-12-28": 1,
   "NIFTY 50|2026-12-28": 3,
-  "SENSEX|2026-12-28": 3,
+  "SENSEX|2026-12-28": 4,
   "SILVER (COMEX)|2026-12-28": 3
  },
  "fail": {
@@ -31,6 +31,7 @@
   "NIFTY 50|st|up": "2026-12-28T10:20:00",
   "SENSEX|orb|up": "2026-12-28T10:35:00",
   "SENSEX|pdl|dn": "2026-12-28T09:50:00",
+  "SENSEX|st|dn": "2026-12-28T12:15:00",
   "SENSEX|st|up": "2026-12-28T10:40:00",
   "SILVER (COMEX)|pdl|dn": "2026-12-28T10:20:00",
   "SILVER (COMEX)|st|dn": "2026-12-28T11:05:00",
