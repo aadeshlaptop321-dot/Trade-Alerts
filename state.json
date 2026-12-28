@@ -1,6 +1,7 @@
 {
  "count": {
-  "CRUDE OIL (WTI)|2026-12-28": 1
+  "CRUDE OIL (WTI)|2026-12-28": 1,
+  "SENSEX|2026-12-28": 1
  },
  "fail": {
   "BANK NIFTY": 0,
@@ -13,7 +14,8 @@
  },
  "morning": "2026-12-28",
  "sent": {
-  "CRUDE OIL (WTI)|st|up": "2026-12-28T09:25:00"
+  "CRUDE OIL (WTI)|st|up": "2026-12-28T09:25:00",
+  "SENSEX|pdl|dn": "2026-12-28T09:50:00"
  },
  "stale": {
   "BANK NIFTY": "2026-12-25",
