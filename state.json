@@ -1,5 +1,7 @@
 {
- "count": {},
+ "count": {
+  "SENSEX|2026-12-29": 1
+ },
  "fail": {
   "BANK NIFTY": 0,
   "CRUDE OIL (WTI)": 0,
@@ -27,7 +29,7 @@
   "NIFTY 50|st|up": "2026-12-28T14:55:00",
   "SENSEX|orb|up": "2026-12-28T13:30:00",
   "SENSEX|pdl|dn": "2026-12-28T09:50:00",
-  "SENSEX|st|dn": "2026-12-28T12:15:00",
+  "SENSEX|st|dn": "2026-12-29T09:30:00",
   "SENSEX|st|up": "2026-12-28T10:40:00",
   "SILVER (COMEX)|pdl|dn": "2026-12-28T12:25:00",
   "SILVER (COMEX)|st|dn": "2026-12-28T18:00:00",
