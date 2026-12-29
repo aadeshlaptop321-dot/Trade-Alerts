@@ -1,6 +1,6 @@
 {
  "count": {
-  "BANK NIFTY|2026-12-29": 2,
+  "BANK NIFTY|2026-12-29": 3,
   "NATURAL GAS|2026-12-29": 3,
   "NIFTY 50|2026-12-29": 2,
   "SENSEX|2026-12-29": 3
@@ -16,6 +16,7 @@
  },
  "morning": "2026-12-29",
  "sent": {
+  "BANK NIFTY|orb|dn": "2026-12-29T11:25:00",
   "BANK NIFTY|orb|up": "2026-12-28T13:10:00",
   "BANK NIFTY|pdh|up": "2026-12-29T09:50:00",
   "BANK NIFTY|st|dn": "2026-12-29T10:25:00",
