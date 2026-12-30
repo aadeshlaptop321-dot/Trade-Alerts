@@ -10,9 +10,9 @@
  },
  "fail": {
   "BANK NIFTY": 0,
-  "CRUDE OIL (WTI)": 1,
+  "CRUDE OIL (WTI)": 0,
   "GOLD (COMEX)": 0,
-  "NATURAL GAS": 0,
+  "NATURAL GAS": 1,
   "NIFTY 50": 0,
   "SENSEX": 0,
   "SILVER (COMEX)": 0
