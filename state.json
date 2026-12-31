@@ -1,23 +1,23 @@
 {
  "count": {
-  "BANK NIFTY|2026-12-31": 1,
+  "BANK NIFTY|2026-12-31": 2,
   "SENSEX|2026-12-31": 1
  },
  "fail": {
   "BANK NIFTY": 0,
-  "CRUDE OIL (WTI)": 70,
-  "GOLD (COMEX)": 70,
-  "NATURAL GAS": 70,
+  "CRUDE OIL (WTI)": 71,
+  "GOLD (COMEX)": 71,
+  "NATURAL GAS": 71,
   "NIFTY 50": 0,
   "SENSEX": 0,
-  "SILVER (COMEX)": 70
+  "SILVER (COMEX)": 71
  },
  "morning": "2026-12-31",
  "sent": {
   "BANK NIFTY|orb|dn": "2026-12-30T12:15:00",
   "BANK NIFTY|orb|up": "2026-12-28T13:10:00",
   "BANK NIFTY|pdh|up": "2026-12-29T09:50:00",
-  "BANK NIFTY|pdl|dn": "2026-12-31T10:35:00",
+  "BANK NIFTY|pdl|dn": "2026-12-31T11:30:00",
   "BANK NIFTY|st|dn": "2026-12-30T11:05:00",
   "BANK NIFTY|st|up": "2026-12-30T14:30:00",
   "CRUDE OIL (WTI)|pdh|up": "2026-12-28T13:15:00",
