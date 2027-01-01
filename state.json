@@ -1,17 +1,17 @@
 {
  "count": {
   "BANK NIFTY|2027-01-01": 6,
-  "NIFTY 50|2027-01-01": 5,
+  "NIFTY 50|2027-01-01": 6,
   "SENSEX|2027-01-01": 5
  },
  "fail": {
   "BANK NIFTY": 0,
-  "CRUDE OIL (WTI)": 295,
-  "GOLD (COMEX)": 295,
-  "NATURAL GAS": 295,
+  "CRUDE OIL (WTI)": 296,
+  "GOLD (COMEX)": 296,
+  "NATURAL GAS": 296,
   "NIFTY 50": 0,
   "SENSEX": 0,
-  "SILVER (COMEX)": 295
+  "SILVER (COMEX)": 296
  },
  "morning": "2027-01-01",
  "sent": {
@@ -31,7 +31,7 @@
   "NATURAL GAS|st|dn": "2026-12-30T18:55:00",
   "NATURAL GAS|st|up": "2026-12-30T12:55:00",
   "NIFTY 50|orb|dn": "2026-12-30T12:00:00",
-  "NIFTY 50|orb|up": "2027-01-01T09:55:00",
+  "NIFTY 50|orb|up": "2027-01-01T14:00:00",
   "NIFTY 50|pdh|up": "2027-01-01T12:15:00",
   "NIFTY 50|pdl|dn": "2026-12-30T14:40:00",
   "NIFTY 50|st|dn": "2027-01-01T13:45:00",
