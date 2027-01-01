@@ -6,12 +6,12 @@
  },
  "fail": {
   "BANK NIFTY": 0,
-  "CRUDE OIL (WTI)": 371,
-  "GOLD (COMEX)": 371,
-  "NATURAL GAS": 371,
+  "CRUDE OIL (WTI)": 372,
+  "GOLD (COMEX)": 372,
+  "NATURAL GAS": 372,
   "NIFTY 50": 0,
   "SENSEX": 0,
-  "SILVER (COMEX)": 371
+  "SILVER (COMEX)": 372
  },
  "morning": "2027-01-01",
  "sent": {
